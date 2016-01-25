@@ -1,5 +1,5 @@
 ##### COPY THIS TO YOUR ISSUE REPORT AND MODIFY #####
-
+<pre><code>
 AFI better explosives: x.x.x
 
 **Mods/repository:**
@@ -19,3 +19,4 @@ AFI better explosives: x.x.x
 
 **RPT log file:**
 * Add a link (pastebin.com) to the client or server RPT file.
+</code></pre>
