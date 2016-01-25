@@ -1,8 +1,7 @@
 ##### 1. COPY THE CODE BELOW ######
 ##### 2. CLICK 'New issue' <a href="https://github.com/ARMAFinland/afi_better_explosives/issues" target="_blank">HERE</a>. #####
 ##### 3. EDIT AFTER * AND CLICK 'Submit new issue' ######
-<pre><code>
-AFI better explosives: x.x.x
+<pre><code>AFI better explosives: x.x.x
 
 **Mods/repository:**
 * AFI Repository
