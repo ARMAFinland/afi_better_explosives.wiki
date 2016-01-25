@@ -1,4 +1,6 @@
-`AFI better explosives: x.x.x
+##### COPY THIS TO YOUR ISSUE REPORT AND MODIFY #####
+
+AFI better explosives: x.x.x
 
 **Mods/repository:**
 * AFI Repository
@@ -16,4 +18,4 @@
 * A possible answer might be "Multiplayer", "Editor" or "Singleplayer"
 
 **RPT log file:**
-* Add a link (pastebin.com) to the client or server RPT file.`
+* Add a link (pastebin.com) to the client or server RPT file.
