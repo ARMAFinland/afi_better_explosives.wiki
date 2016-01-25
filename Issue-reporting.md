@@ -1,6 +1,6 @@
-`AFI better explosives: x.x.x`
+`AFI better explosives: x.x.x
 
-`**Mods/repository:**
+**Mods/repository:**
 * AFI Repository
 
 **Placed Modules:**
