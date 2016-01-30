@@ -1,9 +1,8 @@
-Adds ACE frags to explosives and improves explosives realism/gameplay balance.
+Improves explosives realism/gameplay balance.
 
 ######<p>**1. FEATURES:** ######
-* Explosives function now realistically
+* Explosives function now more realistically
 * Adds IEDs with and without PressurePlate
-* Adds ACE frags to vanilla AP mines and IEDs
 * Adds new ringtones to IED cellphone ringing
 * Adds new different color shooting tripflares (_shoots a flare in the air when tripped)_
 * Adds new different color ground tripflares _(lights a flare on the ground and makes a loud whistle noise)_
