@@ -18,7 +18,6 @@ Needs **@CBA_A3** and **@ACE3**
 ***
 **AUTHORS:**   
 Johnson   
-Anatooli   
 -- --
 ##### 2. <a href="https://github.com/ARMAFinland/afi_better_explosives/wiki/Classnames">CLASSNAMES</a> #####
 ##### 3. <a href="https://github.com/ARMAFinland/afi_better_explosives/wiki/Issue-reporting">ISSUE REPORTING</a> #####
